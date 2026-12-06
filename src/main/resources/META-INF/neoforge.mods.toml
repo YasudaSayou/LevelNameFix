@@ -1,0 +1,13 @@
+modLoader = "javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="levelnamefix"
+version="1.0.0"
+displayName="Level Name Fix"
+authors="YasudaSayou"
+description='''Fix level name display.'''
+
+[[mixins]]
+config="levelnamefix.mixins.json"
